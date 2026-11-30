@@ -20,7 +20,7 @@ classifiers = [
   "Topic :: Utilities",
 ]
 dependencies = [
-  "httpx==0.28.*",
+  "httpx==0.29.*",
   "httpx-retries>=0.5,<0.7",
 ]
 
