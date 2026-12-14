@@ -451,7 +451,7 @@ class RQLQuery:
         """
         return self._list("in", value)
 
-    def null(self, value: bool) -> Self:  # ruff:ignore[boolean-type-hint-positional-argument]
+    def null(self, value: bool) -> Self:  # ruff:ignore[boolean-annotated-positional-parameter]
         """Applies the `null` operator to the field this `RQLQuery` object refers to.
 
         Args:
@@ -466,7 +466,7 @@ class RQLQuery:
         """
         return self._bool("null", value)
 
-    def empty(self, value: bool = True) -> Self:  # ruff:ignore[boolean-type-hint-positional-argument, boolean-default-value-positional-argument]
+    def empty(self, value: bool = True) -> Self:  # ruff:ignore[boolean-annotated-positional-parameter, boolean-positional-parameter-default]
         """Apply the `empty` operator to the field this `RQLQuery` object refers to.
 
         Args:
