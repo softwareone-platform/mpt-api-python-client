@@ -33,7 +33,7 @@ dev = [
   "freezegun==1.5.*",
   "ipdb==0.13.*",
   "ipython==9.*",
-  "mypy==2.4.*",
+  "mypy==2.5.*",
   "pre-commit==4.7.*",
   "pyfakefs==6.3.*",
   "pytest==9.2.*",
@@ -44,7 +44,7 @@ dev = [
   "pytest-randomly==5.1.*",
   "pytest-reportportal==5.6.*",
   "pytest-rerunfailures==16.7.*",
-  "pytest-xdist==3.8.*",
+  "pytest-xdist==3.9.*",
   "responses==0.26.*",
   "respx==0.23.*",
   "ruff==0.17.*", # force ruff version to have same formatting everywhere
