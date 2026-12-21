@@ -39,8 +39,13 @@ def declare_content_type(file_part: FileTypes, content_type: str) -> FileTypes:
     if not isinstance(file_part, tuple):
         return _upload_filename(file_part), file_part, content_type
 
-    filename, payload, *type_and_headers = file_part
-    declared_type = type_and_headers[0] if type_and_headers else None
-    headers = type_and_headers[1:]
+    if len(file_part) == 2:
+        filename, payload = file_part
+        return filename, payload, content_type
 
-    return (filename, payload, declared_type or content_type, *headers)
+    if len(file_part) == 3:
+        filename, payload, declared_type = file_part
+        return filename, payload, declared_type or content_type
+
+    filename, payload, declared_type, headers = file_part
+    return filename, payload, declared_type or content_type, headers
